@@ -1,0 +1,1 @@
+ALTER TABLE "user" ADD COLUMN "hashed_password" varchar DEFAULT 'unset' NOT NULL;
